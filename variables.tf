@@ -11,7 +11,7 @@ variable "module_sources" {
     }
     cloudfront = {
       source  = "terraform-aws-modules/cloudfront/aws"
-      version = "~> 6.7.1"
+      version = "~> 6.8.0"
     }
     cloudwatch = {
       source  = "terraform-aws-modules/cloudwatch/aws//modules/metric-alarm"
@@ -19,11 +19,11 @@ variable "module_sources" {
     }
     ecs_cluster = {
       source  = "terraform-aws-modules/ecs/aws//modules/cluster"
-      version = "~> 7.6.1"
+      version = "~> 7.7.0"
     }
     ecs_service = {
       source  = "terraform-aws-modules/ecs/aws//modules/service"
-      version = "~> 7.6.1"
+      version = "~> 7.7.0"
     }
     elasticache = {
       source  = "terraform-aws-modules/elasticache/aws"
@@ -35,19 +35,19 @@ variable "module_sources" {
     }
     iam_policy = {
       source  = "terraform-aws-modules/iam/aws//modules/iam-policy"
-      version = "~> 6.8.2"
+      version = "~> 6.11.3"
     }
     iam_role = {
       source  = "terraform-aws-modules/iam/aws//modules/iam-role"
-      version = "~> 6.8.2"
+      version = "~> 6.11.3"
     }
     lambda = {
       source  = "terraform-aws-modules/lambda/aws"
-      version = "~> 8.13.0"
+      version = "~> 8.13.3"
     }
     notify_slack = {
       source  = "terraform-aws-modules/notify-slack/aws"
-      version = "~> 7.5.2"
+      version = "~> 7.5.3"
     }
     rds = {
       source  = "terraform-aws-modules/rds/aws"
@@ -59,7 +59,7 @@ variable "module_sources" {
     }
     s3_bucket = {
       source  = "terraform-aws-modules/s3-bucket/aws"
-      version = "~> 5.17.0"
+      version = "~> 5.18.0"
     }
     secrets_manager = {
       source  = "terraform-aws-modules/secrets-manager/aws"
@@ -71,7 +71,7 @@ variable "module_sources" {
     }
     vpc = {
       source  = "terraform-aws-modules/vpc/aws"
-      version = "~> 6.7.3"
+      version = "~> 6.9.0"
     }
   }
 }
