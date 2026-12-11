@@ -19,11 +19,11 @@ variable "module_sources" {
     }
     ecs_cluster = {
       source  = "terraform-aws-modules/ecs/aws//modules/cluster"
-      version = "~> 7.7.0"
+      version = "~> 7.9.0"
     }
     ecs_service = {
       source  = "terraform-aws-modules/ecs/aws//modules/service"
-      version = "~> 7.7.0"
+      version = "~> 7.9.0"
     }
     elasticache = {
       source  = "terraform-aws-modules/elasticache/aws"
@@ -35,15 +35,15 @@ variable "module_sources" {
     }
     iam_policy = {
       source  = "terraform-aws-modules/iam/aws//modules/iam-policy"
-      version = "~> 6.11.3"
+      version = "~> 6.12.0"
     }
     iam_role = {
       source  = "terraform-aws-modules/iam/aws//modules/iam-role"
-      version = "~> 6.11.3"
+      version = "~> 6.12.0"
     }
     lambda = {
       source  = "terraform-aws-modules/lambda/aws"
-      version = "~> 8.13.3"
+      version = "~> 8.13.4"
     }
     notify_slack = {
       source  = "terraform-aws-modules/notify-slack/aws"
